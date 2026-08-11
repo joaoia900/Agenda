@@ -1,0 +1,6 @@
+{
+  "name": "Cadastro de Contatos",
+  "description": "Aplicativo completo e moderno para gestão e cadastro de contatos com suporte ao Supabase e armazenamento local.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
